@@ -1,0 +1,1 @@
+O microscópio confocal de varredura à laser é bastante utilizado na identificação de células. 
